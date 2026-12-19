@@ -34,7 +34,7 @@ export interface RateLimitOptions {
   /** window length in seconds */
   windowSec: number;
   /** max requests allowed per window */
-  max: number;
+  max: number; 
   /** namespace so different routes don't share a counter */
   prefix: string;
   /** counter key; defaults to the authenticated user, then the client IP */
